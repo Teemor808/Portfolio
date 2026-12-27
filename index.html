@@ -63,7 +63,6 @@
         color: #ffffff;
       }
 
-      /* Custom Scrollbar */
       ::-webkit-scrollbar {
         width: 10px;
       }
@@ -78,7 +77,6 @@
         background: #2563eb;
       }
 
-      /* Typing Effect Cursor */
       .typing-cursor::after {
         content: "|";
         animation: blink 1s step-start infinite;
@@ -90,7 +88,6 @@
         }
       }
 
-      /* Project Card Hover Setup */
       .project-card {
         transition: all 0.3s ease;
       }
@@ -103,7 +100,6 @@
         color: #60a5fa;
       }
 
-      /* Section Titles Line */
       .section-heading::after {
         content: "";
         display: block;
@@ -231,7 +227,6 @@
           </p>
         </div>
         <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 text-left mt-12">
-    <!-- Education & Skills -->
     <div class="bg-gray-900 p-6 rounded-xl border border-gray-800">
         <h3 class="text-2xl font-bold text-blue-500 mb-4">Background</h3>
         <p class="text-gray-300 mb-2"><strong>Education:</strong> BSc. Computer Science, Moi University</p>
@@ -251,7 +246,6 @@
         </h2>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-          <!-- Experience -->
           <div>
             <h3 class="text-xl font-semibold text-textBright mb-6">
               Work & Roles
@@ -292,13 +286,11 @@
             </div>
           </div>
 
-          <!-- Skills -->
           <div>
             <h3 class="text-xl font-semibold text-textBright mb-6">
               Technical Arsenal
             </h3>
             <div class="flex flex-wrap gap-3">
-              <!-- Skill Tags -->
               <span
                 class="px-4 py-2 bg-bgCard text-textBright text-sm rounded border border-borderDark hover:-translate-y-1 hover:border-accent hover:text-accentLight transition-all cursor-default shadow-sm"
                 >Java</span
@@ -337,13 +329,10 @@
       </section>
 
       
-        <!-- Projects Section -->
 <section id="projects" class="py-20 px-8 max-w-6xl mx-auto">
     <h2 class="text-4xl font-bold text-center mb-12 text-white"><span class="text-blue-500">My</span> Projects</h2>
     
-    <!-- THIS is the exact ID the JavaScript is looking for -->
     <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- The JavaScript will automatically generate and insert the project cards right here -->
     </div>
 </section>
         
@@ -365,7 +354,6 @@
         >
           Say Hello
         </a>
-        <!-- Download CV Button -->
 <div class="mt-10 flex justify-center">
     <a href="Timothy CV.pdf" download="Timothy_Chula_Lwambi_CV.pdf" class="inline-flex items-center gap-2 px-8 py-3 bg-transparent border-2 border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white rounded-full font-bold tracking-wide transition-all duration-300 shadow-[0_0_15px_rgba(59,130,246,0.2)] hover:shadow-[0_0_20px_rgba(59,130,246,0.6)]">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -376,7 +364,6 @@
 </div>
 <form action="https://formspree.io/f/xbglvqby" method="POST" class="max-w-2xl mx-auto flex flex-col gap-6 mt-10">
     
-    <!-- Formspree needs the 'name' attributes to know what data is being sent -->
     <input type="text" name="name" placeholder="Your Name" required class="w-full bg-gray-900 border border-gray-800 rounded-lg p-4 text-white focus:outline-none focus:border-blue-500 transition-colors shadow-sm hover:shadow-[0_0_10px_rgba(59,130,246,0.1)]">
     
     <input type="email" name="email" placeholder="Your Email" required class="w-full bg-gray-900 border border-gray-800 rounded-lg p-4 text-white focus:outline-none focus:border-blue-500 transition-colors shadow-sm hover:shadow-[0_0_10px_rgba(59,130,246,0.1)]">
@@ -412,24 +399,17 @@
       </div>
       <p>Built by Timothy Chula Lwambi</p>
     </footer>
-<!-- Image Slider Modal -->
 <div id="image-modal" class="fixed inset-0 bg-black/95 z-50 hidden flex-col items-center justify-center backdrop-blur-sm">
-    <!-- Close Button -->
     <button onclick="closeModal()" class="absolute top-6 right-8 text-white text-5xl hover:text-blue-500 transition cursor-pointer">&times;</button>
     
-    <!-- Previous Button -->
     <button onclick="changeImage(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 text-white text-6xl hover:text-blue-500 p-4 transition cursor-pointer">&#10094;</button>
     
-    <!-- The Image -->
     <img id="modal-image" src="" alt="Project Screenshot" class="max-h-[85vh] max-w-[85vw] object-contain rounded-lg border border-gray-800 shadow-2xl">
     
-    <!-- Next Button -->
     <button onclick="changeImage(1)" class="absolute right-4 top-1/2 -translate-y-1/2 text-white text-6xl hover:text-blue-500 p-4 transition cursor-pointer">&#10095;</button>
     
-    <!-- Image Counter (e.g., 1 / 5) -->
     <div id="image-counter" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-gray-400 text-lg font-medium tracking-widest"></div>
 </div>
-<!-- Back to Top Floating Button -->
 <button id="backToTopBtn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });" class="fixed bottom-8 right-8 z-50 p-3 bg-gray-900 border border-gray-800 text-blue-500 rounded-full shadow-lg hover:bg-blue-600 hover:text-white hover:shadow-[0_0_15px_rgba(37,99,235,0.6)] transition-all duration-500 cursor-pointer group opacity-0 pointer-events-none translate-y-10">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="transform group-hover:-translate-y-1 transition-transform duration-300">
         <path d="M12 19V5"></path>
@@ -439,39 +419,96 @@
     <script>
 const projectsGrid = document.getElementById('projects-grid');
 
-// 1. Add your image filenames to the "images" array for each project
 const projectsData = [
+    {
+        title: "DoohLogs™",
+        featured: true,
+        label: "Native Android · Offline-First · v1.0",
+        platform: "Android",
+        tagline: "Privacy-first, double-entry personal budgeting and cashflow accountability for Android.",
+        description: "Built to replace passive month-end expense charts with real-time Safe-to-Spend pacing, immutable double-entry accounting, and solo accountability friction. Runs completely offline in an encrypted local ledger with zero SMS inbox permissions.",
+        highlights: [
+            "Supports Salaried, Irregular/Stipend (Holding Vault with 5-day late-payout buffer), and Hybrid income rhythms with automatic monthly cycle rollover.",
+            'Exact minor-unit (<code class="text-[#D1D5DB]">Long</code> / <code class="text-[#D1D5DB]">BigDecimal</code>) double-entry ledger supporting multi-currency tracking (KES, USD, EUR, GBP, UGX, TZS) and reversal-only <code class="text-[#D1D5DB]">[Void]</code> edits.',
+            'On-device M-Pesa confirmation paste/share parsing with automatic duplicate reference blocking and zero <code class="text-[#D1D5DB]">READ_SMS</code> access.',
+            "Pre-spend simulator, 24-hour cooling-off gate (WorkManager), explainable On-Track Score (40/30/15/15), Avalanche vs. Snowball debt payoff, and 90-day stress-test simulator.",
+            'Encrypted at rest via SQLCipher + Android Keystore, Biometric/PIN App Lock, <code class="text-[#D1D5DB]">FLAG_SECURE</code> screen hardening, passphrase-encrypted <code class="text-[#D1D5DB]">.dlbk</code> backups, and formula-safe <code class="text-[#D1D5DB]">.csv</code> export.'
+        ],
+        tech: ["Kotlin", "Jetpack Compose", "Material 3", "Room 3", "SQLCipher", "WorkManager", "Navigation 3"],
+        github: "https://github.com/Teemor808/DoohLogs",
+        githubLabel: "Source & README",
+        footerNote: "All Rights Reserved · 2026",
+        images: ["doohlogs-1.jpeg", "doohlogs-2.jpeg", "doohlogs-3.jpeg", "doohlogs-4.jpeg"],
+        emblem: `<svg viewBox="0 0 100 100" class="h-full w-full" role="img" aria-label="DoohLogs LD emblem"><rect width="100" height="100" fill="#121433" /><path d="M26 22 V78 H45" fill="none" stroke="#F6F2EA" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M44 22 H46 A28 28 0 0 1 46 78 H44" fill="none" stroke="#D48B70" stroke-width="12.5" stroke-linecap="round" /><circle cx="46" cy="50" r="7.5" fill="#D48B70" /></svg>`
+    },
     {
         title: "Airline Management System",
         description: "A web application featuring seat availability tracking, customer administration, and automated ticket generation.",
         tech: ["Python", "Flask", "SQLite", "HTML/CSS"],
         github: "https://github.com/Teemor808/Kenya-Airways-booking-System",
         live: "#",
-        images: ["airline-1.png", "airline-2.png", "airline-3.png"] 
+        images: ["airline-1.png", "airline-2.png", "airline-3.png"]
     },
     {
         title: "GradPulse",
         description: "An interactive graduation tribute and e-invite web app featuring dual creator modes, 8 custom themes, a humanized Gemini AI message writer, zero-database URL state compression, Cloudinary photo memories, WhatsApp RSVPs, and an M-Pesa gift widget.",
         tech: ["JavaScript", "Gemini AI", "Tailwind CSS", "Vercel", "Cloudinary"],
-        github: "https://github.com/Teemor808/Gradpulse", // Replace with your actual GitHub username
-        live: "https://gradpulse.vercel.app",     
-        images: ["gradpulse-1.png", "gradpulse-2.png"] 
+        github: "https://github.com/Teemor808/Gradpulse",
+        live: "https://gradpulse.vercel.app",
+        images: ["gradpulse-1.png", "gradpulse-2.png"]
     }
 ];
 
-// Variables to track which project's images are currently open in the slider
 let currentImages = [];
 let currentIndex = 0;
 
-// 2. Generate the cards
 projectsData.forEach((project, index) => {
-    const techSpans = project.tech.map(t => `<span class="px-3 py-1 bg-blue-900/30 text-blue-400 rounded-full text-sm border border-blue-800/50">${t}</span>`).join('');
-    
-    // Grab the first image to use as the card cover, or show a placeholder if none exist
     const coverImage = project.images && project.images.length > 0 ? project.images[0] : '';
-    
-    // Create the clickable image area
-    const imageContainer = coverImage 
+
+    if (project.featured) {
+        const titleHtml = project.title.replace('™', '<sup class="ml-0.5 text-[10px] font-medium text-[#9CA3AF]">™</sup>');
+        const techSpans = project.tech.map(t => `<span class="rounded-md border border-[#1E2A44] bg-[#05080F] px-2.5 py-1 text-[11px] font-medium text-[#CBD5E1]">${t}</span>`).join('');
+        const highlightsHtml = project.highlights.map(h => `<li class="flex items-start gap-2"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#E8954A]"></span><span>${h}</span></li>`).join('');
+        const mediaHtml = coverImage
+            ? `<div onclick="openModal(${index})" class="relative min-h-[320px] h-full w-full overflow-hidden rounded-xl border border-[#1E2A44] bg-[#05080F] cursor-pointer group/img"><img src="${coverImage}" alt="${project.title}" class="absolute inset-0 h-full w-full object-contain p-3 transition-transform duration-500 group-hover/img:scale-105"><div class="absolute inset-0 flex items-center justify-center bg-[#05080F]/65 opacity-0 pointer-events-none transition-opacity duration-300 group-hover/img:opacity-100"><span class="rounded-lg border border-[#1E2A44] bg-[#0B1324]/95 px-4 py-2 text-xs font-semibold tracking-wide text-[#F4F5F7]">View (${project.images.length})</span></div></div>`
+            : '';
+
+        const card = `
+        <article class="group relative md:col-span-2 flex h-full flex-col justify-between rounded-2xl border border-[#1E2A44] bg-[#0B1324] p-6 transition-colors duration-200 hover:border-[#E8954A]/60">
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-12">
+                <div class="md:col-span-5">${mediaHtml}</div>
+                <div class="md:col-span-7">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="h-12 w-12 shrink-0 overflow-hidden rounded-xl border border-[#1E2A44] bg-[#121433]">${project.emblem}</div>
+                            <div>
+                                <h3 class="text-lg font-semibold tracking-tight text-[#F4F5F7]">${titleHtml}</h3>
+                                <p class="text-xs font-medium text-[#E8954A]">${project.label}</p>
+                            </div>
+                        </div>
+                        <span class="rounded-full border border-[#1E2A44] bg-[#05080F] px-2.5 py-1 text-[11px] font-medium text-[#D1D5DB]">${project.platform}</span>
+                    </div>
+                    <p class="mt-4 text-sm font-medium text-[#E5E7EB]">${project.tagline}</p>
+                    <p class="mt-2 text-sm leading-relaxed text-[#CBD5E1]">${project.description}</p>
+                    <ul class="mt-4 space-y-2 text-xs leading-relaxed text-[#9CA3AF]">${highlightsHtml}</ul>
+                    <div class="mt-5 flex flex-wrap gap-2">${techSpans}</div>
+                </div>
+            </div>
+            <div class="mt-6 flex items-center justify-between gap-3 border-t border-[#1E2A44] pt-4">
+                <span class="text-[11px] text-[#9CA3AF]">${project.footerNote}</span>
+                <a href="${project.github}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg border border-[#1E2A44] bg-[#142B59] px-3.5 py-1.5 text-xs font-semibold text-[#F4F5F7] transition-colors hover:bg-[#1C3A75]">
+                    ${project.githubLabel}
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-3.5 w-3.5" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" /></svg>
+                </a>
+            </div>
+        </article>`;
+
+        projectsGrid.innerHTML += card;
+        return;
+    }
+
+    const techSpans = project.tech.map(t => `<span class="px-3 py-1 bg-blue-900/30 text-blue-400 rounded-full text-sm border border-blue-800/50">${t}</span>`).join('');
+    const imageContainer = coverImage
         ? `<img src="${coverImage}" alt="${project.title}" class="w-full h-full object-cover cursor-pointer hover:scale-105 transition duration-500" onclick="openModal(${index})">`
         : `<span>[No Image]</span>`;
 
@@ -479,7 +516,6 @@ projectsData.forEach((project, index) => {
         <div class="bg-gray-900 border border-gray-800 rounded-xl overflow-hidden hover:-translate-y-2 transition duration-300 flex flex-col group">
             <div class="h-56 bg-gray-800 flex items-center justify-center text-gray-500 border-b border-gray-800 relative overflow-hidden">
                 ${imageContainer}
-                <!-- Hover overlay text -->
                 ${coverImage ? `<div class="absolute inset-0 bg-blue-900/40 flex items-center justify-center opacity-0 group-hover:opacity-100 pointer-events-none transition duration-300"><span class="text-white font-bold tracking-wider bg-black/50 px-4 py-2 rounded-lg">View</span></div>` : ''}
             </div>
             <div class="p-6 flex-grow">
@@ -494,61 +530,57 @@ projectsData.forEach((project, index) => {
             </div>
         </div>
     `;
-    
+
     projectsGrid.innerHTML += card;
 });
 
-// 3. Modal Control Functions
 function openModal(projectIndex) {
     currentImages = projectsData[projectIndex].images;
-    if (!currentImages || currentImages.length === 0) return; // Do nothing if no images
-    
+    if (!currentImages || currentImages.length === 0) return;
+
     currentIndex = 0;
     updateModalImage();
-    
+
     const modal = document.getElementById('image-modal');
     modal.classList.remove('hidden');
     modal.classList.add('flex');
-    document.body.style.overflow = 'hidden'; // Stop the background website from scrolling
+    document.body.style.overflow = 'hidden';
 }
 
 function closeModal() {
     const modal = document.getElementById('image-modal');
     modal.classList.add('hidden');
     modal.classList.remove('flex');
-    document.body.style.overflow = 'auto'; // Turn background scrolling back on
+    document.body.style.overflow = 'auto';
 }
 
 function changeImage(direction) {
     currentIndex += direction;
-    
-    // Loop back to the start if we go past the last image
+
     if (currentIndex >= currentImages.length) {
         currentIndex = 0;
     }
-    // Loop to the end if we go backwards past the first image
     if (currentIndex < 0) {
         currentIndex = currentImages.length - 1;
     }
-    
+
     updateModalImage();
 }
 
 function updateModalImage() {
     const modalImg = document.getElementById('modal-image');
     const counter = document.getElementById('image-counter');
-    
+
     modalImg.src = currentImages[currentIndex];
     counter.innerText = `${currentIndex + 1} / ${currentImages.length}`;
 }
 
-// Close the modal if the user clicks anywhere on the dark background
 document.getElementById('image-modal').addEventListener('click', function(e) {
     if (e.target === this) {
         closeModal();
     }
 });
-// --- Typing Effect ---
+
 const titles = ["Software Developer.", "Web Developer.", "Cybersecurity Professional."];
 let titleIndex = 0;
 let charIndex = 0;
@@ -557,46 +589,37 @@ let isDeleting = false;
 function typeEffect() {
     const currentTitle = titles[titleIndex];
     const typingElement = document.getElementById('typing-text');
-    
+
     if (isDeleting) {
-        // Remove a character
         typingElement.innerText = currentTitle.substring(0, charIndex - 1);
         charIndex--;
     } else {
-        // Add a character
         typingElement.innerText = currentTitle.substring(0, charIndex + 1);
         charIndex++;
     }
-    
-    // Set speeds (typing is slower than deleting)
+
     let timer = isDeleting ? 50 : 100;
-    
-    // If word is finished typing, pause before deleting
+
     if (!isDeleting && charIndex === currentTitle.length) {
-        timer = 2000; // Pause for 2 seconds
+        timer = 2000;
         isDeleting = true;
-    } 
-    // If word is completely deleted, move to the next word
-    else if (isDeleting && charIndex === 0) {
+    } else if (isDeleting && charIndex === 0) {
         isDeleting = false;
         titleIndex = (titleIndex + 1) % titles.length;
     }
-    
+
     setTimeout(typeEffect, timer);
 }
 
-// Start the typing effect immediately
 typeEffect();
-// Back to Top Button Logic
+
 const backToTopBtn = document.getElementById('backToTopBtn');
 
 window.addEventListener('scroll', () => {
-    // If you scroll down more than 300 pixels, show the button
     if (window.scrollY > 300) {
         backToTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-10');
         backToTopBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
     } else {
-        // Otherwise, hide it
         backToTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-10');
         backToTopBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
     }
